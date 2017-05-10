@@ -12,8 +12,8 @@ ROS передаёт данные в конечном итоге по TCP (кл�
 
 ## Где искать решение?
 
-Я сделал честный форк репозитория `ros_comm`, он расположен вот [здесь](https://github.com/vasalf/ros_comm), мои изменения находятся в ветке `service-intra-process-communication`. Впрочем, на всякий случай, патч от оригинальной ветки `kinetic-devel` на всякий случай лежит и в этом репозитории и называется `intra-process_service_communication.patch`. 
+Я сделал честный форк репозитория `ros_comm`, он расположен вот [здесь](https://github.com/vasalf/ros_comm), мои изменения находятся в ветке `service-intra-process-communication`. Впрочем, патч от оригинальной ветки `kinetic-devel` на всякий случай лежит и в этом репозитории и называется `intra-process_service_communication.patch`. 
 
 ## На чём я тестировал?
 
-В этом репозитории лежат два моих теста -- однопоточный (`single_thread`) и многопоточный ('multiple_thread`). Собирается проект так же как и любой другой ROS-пакет, package называется `test_intra_process_service_communication`, в нём, соответственно, есть исполняемые файлы `single_thread` и `multiple_threads`. Можно также проверить, что со стороны при этом всё ещё можно обратиться к сервису, выполнив в момент, когда запущены `single_thread` или `multiple_threads`, исполняемый файл `call_from_outside` из того-же package'а.
+В этом репозитории лежат два моих теста -- однопоточный (`single_thread`) и многопоточный (`multiple_thread`). Собирается проект так же как и любой другой ROS-пакет, package называется `test_intra_process_service_communication`, в нём, соответственно, есть исполняемые файлы `single_thread` и `multiple_threads`. Можно также проверить, что со стороны при этом всё ещё можно обратиться к сервису, выполнив в момент, когда запущены `single_thread` или `multiple_threads`, исполняемый файл `call_from_outside` из того-же package'а.
